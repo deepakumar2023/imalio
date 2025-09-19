@@ -14,7 +14,7 @@ export default function HeroSection() {
           Expertise in Software, Marketing, and IT Services
         </p>
         <Link
-          href="#"
+          href="/contact"
           className="inline-block mt-6 px-8 py-3 border border-white rounded-full text-white hover:bg-white hover:text-[#2D2172] transition"
         >
           Get Started

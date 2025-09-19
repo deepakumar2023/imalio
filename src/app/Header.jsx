@@ -19,11 +19,12 @@ export default function Header() {
         {/* Logo */}
         <Link href="/" className="flex items-center">
           <div className="flex items-center">
-            <img
+            {/* <img
               src="/TEP_logo5.png"
               alt="Logo"
               className="h-15 w-auto"
-            />
+            /> */}
+            <h1 className=" font-extrabold text-[32px]  text-[#2D236D] w-auto"> Imalio</h1>
           </div>
         </Link>
 

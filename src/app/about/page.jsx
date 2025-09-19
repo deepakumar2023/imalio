@@ -7,7 +7,7 @@ function page() {
       quote:
         'Imalio transformed our business with their exceptional software development and digital marketing expertise. Highly recommended!',
       name: 'John Doe',
-      image: '/john.jpg',
+      image: '/services/photo1.avif',
     },
     {
       quote:
