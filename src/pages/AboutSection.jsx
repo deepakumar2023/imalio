@@ -1,7 +1,6 @@
 "use client";
 
 import Image from "next/image";
-import CountUp from "react-countup";
 export default function AboutSection() {
 
 
@@ -27,27 +26,7 @@ export default function AboutSection() {
                         and a focus on quality, Imalio is your partner for digital success.
                     </p>
 
-                    {/* Stats */}
-                    <div className="mt-8 flex justify-center gap-12">
-                        <div className="text-center">
-                            <p className="text-3xl font-bold text-[#725eed]">
-                                <CountUp start={0} end={150} duration={3} />+
-                            </p>
-                            <p className="text-gray-600 text-sm">Client-Centric</p>
-                        </div>
-                        <div className="text-center">
-                            <p className="text-3xl font-bold text-[#725eed]">
-                                <CountUp start={0} end={20} duration={3} />+
-                            </p>
-                            <p className="text-gray-600 text-sm">Years Experience</p>
-                        </div>
-                        <div className="text-center">
-                            <p className="text-3xl font-bold text-[#725eed]">
-                                <CountUp start={0} end={20} duration={3} />+
-                            </p>
-                            <p className="text-gray-600 text-sm">Total Project</p>
-                        </div>
-                    </div>
+                   
 
                     {/* Image Below */}
                     <div className="mt-10 rounded-xl overflow-hidden shadow-md">

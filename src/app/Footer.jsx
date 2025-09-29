@@ -38,9 +38,10 @@ export default function Footer() {
         <div>
           <h3 className="text-sm font-bold mb-3 uppercase">Contact</h3>
 
-          <p className="text-sm">+91-7880958868</p>
+          <p className="text-sm">Phone :  +91-7880958868  +91 74287 91233</p>
+          {/* <p className="text-sm"></p> */}
           {/* <p className="text-sm">+91-7428791233</p> */}
-          <p className="text-sm">info@imalio.com</p>
+          <p className="text-sm">Email : info@imalio.com</p>
           <label className="block text-sm mb-2">Your Email Address</label>
           <input
             type="email"
