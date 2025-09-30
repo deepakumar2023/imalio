@@ -1,8 +1,9 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-  output: "export",
+  output: "export",        // Static export mode
+  trailingSlash: true,     // Adds trailing slash to paths
   images: {
-    unoptimized: true, // 👈 disables optimization
+    unoptimized: true,     // Disables Next.js image optimization
   },
 };
 
