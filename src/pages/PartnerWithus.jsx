@@ -23,9 +23,9 @@ export default function PartnerWithus() {
         <div className="bg-white py-16 px-6">
             {/* Header Section */}
             <div className="max-w-4xl mx-auto text-center">
-                <h1 className="text-3xl md:text-4xl font-bold text-[#2D236D]">
+                <h3 className="text-3xl md:text-4xl font-bold text-[#2D236D]">
                     Partner With Us
-                </h1>
+                </h3>
                 <p className="mt-4 text-gray-600 text-lg">
                     Join hands with us to grow together. We collaborate with innovative
                     companies to build impactful solutions and create value.

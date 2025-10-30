@@ -22,7 +22,8 @@ export default function Header() {
             <img
               src="/Logo/Teprezlogo.jpg"
               alt="Logo"
-              className="h-15 w-[200px]"
+              // className="h-15 w-[200px]"
+               className="h-10 w-[120px] sm:h-12 sm:w-[160px] md:h-14 md:w-[200px] lg:h-15 lg:w-[200px] object-contain"
             />
             {/* <h1 className=" font-extrabold text-[32px]  text-[#2D236D] w-auto"> Imalio</h1> */}
           </div>
@@ -45,6 +46,7 @@ export default function Header() {
         <button
           onClick={() => setOpen(!open)}
           className="md:hidden text-black text-2xl"
+          aria-label="Open icon"
         >
           {open ? <FaTimes /> : <FaBars />}
         </button>
@@ -58,7 +60,8 @@ export default function Header() {
       >
         <div className="flex justify-between items-center px-6 py-4 border-b border-gray-700">
           <span className="text-lg font-bold">Menu</span>
-          <button onClick={() => setOpen(false)} className="text-2xl">
+          <button onClick={() => setOpen(false)} className="text-2xl"
+             aria-label="Open icon">
             <FaTimes />
           </button>
         </div>

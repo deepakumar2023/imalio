@@ -25,7 +25,7 @@ export default function HeroSection() {
       <div className="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-6xl mx-auto pb-16 px-6">
         {/* IT Solutions */}
         <div className="bg-[#3A2A85] p-8 rounded-md text-center shadow-md">
-          <h3 className="text-xl font-semibold">IT Solutions</h3>
+          <h2 className="text-xl font-semibold">IT Solutions</h2>
           <p className="mt-2 text-gray-200 font-sans ">
             Tailored IT solutions for your business needs.
           </p>
@@ -33,15 +33,15 @@ export default function HeroSection() {
 
         {/* Digital Marketing */}
         <div className="bg-[#3A2A85] p-8 rounded-md text-center shadow-md">
-          <h3 className="text-xl font-semibold">Digital Marketing</h3>
+          <h2 className="text-xl font-semibold">Digital Marketing</h2>
           <p className="mt-2 text-gray-200">Mobile App Development</p>
         </div>
 
         {/* Boost Online Presence */}
         <div className="bg-[#3A2A85] p-8 rounded-md text-center shadow-md">
-          <h3 className="text-xl font-semibold">
+          <h2 className="text-xl font-semibold">
             Boost your online presence and reach customers.
-          </h3>
+          </h2>
           <p className="mt-2 text-gray-200 font-sans">
             Creating engaging apps for Android and iOS.
           </p>

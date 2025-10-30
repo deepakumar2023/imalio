@@ -3,18 +3,15 @@
 import Image from "next/image";
 export default function AboutSection() {
 
-
-
     return (
         <>
-
             <section className="py-10 px-6 md:px-12 bg-white border-t border-b border-purple-800">
                 <div className="max-w-5xl mx-auto text-center">
                     {/* Text Content */}
-                    <h2 className="text-3xl md:text-4xl font-bold text-gray-900  text-center xs:text-left font-sans">
+                    <h2 className="text-3xl md:text-4xl font-bold text-gray-900  text-center xs:text-left">
                         About Imalio: Your Trusted Partner
                     </h2>
-                    <p className="mt-4 text-gray-700 leading-relaxed text-left font-sans">
+                    <p className="mt-4 text-gray-700 leading-relaxed text-left">
                         Imalio is a trusted IT and digital services company with 10+ years of
                         experience in{" "}
                         <span className="font-semibold">

@@ -29,7 +29,7 @@ export default function Services() {
         <h2 className="text-3xl md:text-4xl font-bold text-white">
           Our Services Overview
         </h2>
-        <p className="mt-4 text-purple-100 max-w-2xl mx-auto text-left">
+        <p className="mt-4 text-white max-w-2xl mx-auto text-left">
           Explore our comprehensive solutions in software development, digital
           marketing, mobile apps, IT, and staffing.
         </p>
